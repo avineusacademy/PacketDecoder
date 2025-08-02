@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  decoder-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pkt_decoder
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    restart: unless-stopped

@@ -1,0 +1,7 @@
+docker-compose up --build
+or
+docker-compose build
+docker-compose up
+
+In browser open
+http://localhost:8501
